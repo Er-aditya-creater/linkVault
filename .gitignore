@@ -1,0 +1,20 @@
+# Ignore Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+package-lock.json
+client/package-lock.json
+server/package-lock.json
+
+# Ignore Database
+*.sqlite
+*.db
+server/database.sqlite
+
+# Ignore Uploads
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Ignore Environment Files
+.env
+.DS_Store
